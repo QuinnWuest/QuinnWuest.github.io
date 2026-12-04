@@ -207,6 +207,21 @@
     src: url('../font/hieroglyphics.ttf');
 }
 
+/* Honeycombs */
+@font-face {
+    font-family: 'Adornos';
+    font-style: normal;
+    font-weight: normal;
+    src: url('../font/Adornos.ttf');
+}
+
+@font-face {
+    font-family: 'Hexagons';
+    font-style: normal;
+    font-weight: normal;
+    src: url('../font/Hexagons.ttf');
+}
+
 /* Juxtacolored Cube */
 @font-face {
     font-family: 'Poppins';
